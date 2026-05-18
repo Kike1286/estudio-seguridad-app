@@ -1,4 +1,4 @@
-pythonimport streamlit as st
+import streamlit as st
 from docx import Document
 from docx.shared import Inches, Pt, RGBColor
 from docx.enum.text import WD_ALIGN_PARAGRAPH
